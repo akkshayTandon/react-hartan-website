@@ -24,7 +24,7 @@ export const buildWithHartan = [
         heading: "Hartan",
     },
     {
-        linkSrc: "https://technoconnect.io",
+        linkSrc: "https://techno-connect-website.netlify.app/",
         imgSrc: "/screenshot/technoconnect-screenshot.png",
         heading: "Technoconnect",
     },
